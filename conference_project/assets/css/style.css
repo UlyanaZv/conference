@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #252b3b;
+    line-height: 1.5;
+}
+
+.container, .page-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+a {
+    color: #3156a3;
+    text-decoration: none;
+}
+
+a:hover { text-decoration: underline; }
+
+/* Шапка и подвал */
+.header, .footer {
+    background: #202b45;
+    color: white;
+    padding: 18px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.header a, .footer a {
+    color: white;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-button { margin-left: 12px; }
+
+.footer {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* Главная */
+.hero {
+    padding: 50px 0;
+    background: #e5ebf8;
+}
+
+.hero-content {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.hero h1 { font-size: 32px; }
+
+.eyebrow {
+    color: #3156a3;
+    font-weight: bold;
+}
+
+.rooms-section, .page-container {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.room-grid, .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.room-card, .stat-card, .request-card,
+.form-card, .empty-state, .auth-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #0000000d;
+}
+
+.room-visual {
+    min-height: 110px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    background: #3156a3;
+    color: white;
+    font-size: 22px;
+}
+
+.room-coworking { background: #547e9e; }
+.room-small { background: #6574a5; }
+
+.room-info, .request-details {
+    display: grid;
+    gap: 8px;
+}
+
+.stat-card { text-align: center; }
+
+/* Формы */
+.auth-container {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.auth-card, .form-card {
+    width: 100%;
+    max-width: 480px;
+    margin: auto;
+}
+
+.logo, .auth-link, .subtitle {
+    text-align: center;
+}
+
+.subtitle {
+    color: #777;
+    margin: 10px 0 18px;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 13px;
+    border: 1px solid #ccd2df;
+    border-radius: 6px;
+    font: inherit;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #7899e8;
+}
+
+/* Кнопки */
+.btn, button {
+    display: inline-block;
+    padding: 10px 16px;
+    background: #3156a3;
+    color: white;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.btn:hover, button:hover {
+    background: #203d7b;
+    text-decoration: none;
+}
+
+.btn-small { padding: 7px 12px; }
+.auth-card button { width: 100%; }
+.auth-link { margin-top: 15px; }
+.text-link { margin-left: 10px; }
+
+/* Заявки и статусы */
+.page-heading, .request-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.request-list {
+    display: grid;
+    gap: 16px;
+}
+
+.request-number { font-weight: bold; }
+
+.status {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 5px;
+    background: #e5ebf8;
+}
+
+.status-form { margin-top: 12px; }
+.filter-form { margin-bottom: 18px; }
+.review-done { color: #267642; }
+
+/* Ошибки и сообщения */
+.alert {
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 6px;
+    background: #ffe8e8;
+    color: #a32121;
+}
+
+.success {
+    background: #e3f6e8;
+    color: #216b35;
+}
+
+.error { color: #a32121; }
+
+.invalid {
+    border-color: #dc3545;
+    background: #fff5f5;
+}
+
+/* Телефоны */
+@media (max-width: 600px) {
+    .container, .page-container { width: 94%; }
+
+    .header-content, .page-heading, .request-top {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .header-content { text-align: center; }
+
+    .hero h1 { font-size: 25px; }
+
+    .room-grid, .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-card, .form{ 
+        padding: 17px; 
+    }
+
+    .btn, button { max-width: 100%; }
+}
