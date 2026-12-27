@@ -104,7 +104,7 @@ require_once 'includes/auth.php';
 
 <footer class="footer">
     <div class="container">
-        © 2027 Конференции.РФ
+         2027 Конференциия
     </div>
 </footer>
 
